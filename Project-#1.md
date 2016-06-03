@@ -1,9 +1,9 @@
-June 3 Homework:
+#June 3 Homework:
 
 
 Thoughts:
-- be careful with details in coding, watch for ; location
--    
+be careful with details in coding, watch for ; location
+    
 
 
 Question:
