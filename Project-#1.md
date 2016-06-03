@@ -1,7 +1,4 @@
-
-     
-
-
+June 3 Homework:
 
 
 Thoughts:
