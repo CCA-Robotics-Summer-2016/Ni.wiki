@@ -10,7 +10,8 @@
 -want to have motor speed controlled by LDR reading, so if one side is much brighter than the other, the device will turn faster  
 -worked, except with opposite result, the larger the difference in LDR reading, the slower the speed. 
 -definitely a coding issue, maybe something 
--unresolved
+-unresolved  
+
 `
 const int enable1 = 6;
 const int in1 = 4;
