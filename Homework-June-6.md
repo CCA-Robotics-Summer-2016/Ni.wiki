@@ -8,9 +8,9 @@
    
 -2)  
 -want to have motor speed controlled by LDR reading, so if one side is much brighter than the other, the device will turn faster  
--worked, except with opposite result, the larger the difference in LDR reading, the slower the speed. 
--definitely a coding issue, maybe something 
--unresolved  
+-worked, except with opposite result, the larger the difference in LDR reading, the slower the speed. Also the modified speed should still be a constant number, but in this case the motor slows to complete stop. 
+-definitely a coding issue, maybe caused by what falls outside of the if statement that controls speed (enable)?
+-tidied up code, seemed to work, but don't know why it's fixed. 
 
     `  
     const int enable1 = 6; 
@@ -20,8 +20,8 @@
     const int in3 = 12;
     const int in4 = 7;
 
-    int speed1;
-    int speed2;
+    int speed1; // declare speed 1
+    int speed2; // declare speed 2
 
     void setup()
     {
@@ -44,18 +44,18 @@
       Serial.println (sensorValue0);
       Serial.println (sensorValue1);
 
-      speed1=sensorValue0/sensorValue1;
-      speed2=sensorValue1/sensorValue0;
+      speed1=sensorValue0/sensorValue1; // used to modify motor speed1 according to LDR reading ratio
+      speed2=sensorValue1/sensorValue0; // used to modify motor speed2 according to LDR reading ratio
   
-      if (sensorValue0 > sensorValue1)
+      if (sensorValue0 > sensorValue1) 
       {
 
        digitalWrite (in1, HIGH);
        digitalWrite (in2, LOW);
 
-       if ( 1<speed1<2) 
+       if ( 1<speed1<2) //give a limit, so the speed doesn't go too high
        {
-          analogWrite (enable1, 200*speed1);
+          analogWrite (enable1, 200*speed1);  //set starting speed to be 200, if speed1=1, peak at 400
        }
 
        digitalWrite (in3, LOW);
@@ -85,5 +85,68 @@
           analogWrite (enable2, 200*speed2);
        }
       }
-    }`
+    }`  
 
+-After:
+    `  
+    const int enable1 = 6; 
+    const int in1 = 4;
+    const int in2 = 2;
+    const int enable2 = 9;
+    const int in3 = 12;
+    const int in4 = 7;
+
+    int speed1; // declare speed 1
+    int speed2; // declare speed 2
+
+    void setup()
+    {
+      pinMode (enable1, OUTPUT);
+      pinMode (in1, OUTPUT); 
+      pinMode (in2, OUTPUT);
+      pinMode (enable2, OUTPUT);
+      pinMode (in3, OUTPUT);
+      pinMode (in4, OUTPUT);
+      Serial.begin (9600);
+    }
+
+    void loop()
+    {
+      int sensorValue0 = analogRead (A0);
+      delay(10);
+      int sensorValue1 = analogRead (A1);
+      delay(10);
+
+      Serial.println (sensorValue0);
+      Serial.println (sensorValue1);
+
+      speed1=sensorValue0/sensorValue1; // used to modify motor speed1 according to LDR reading ratio
+      speed2=sensorValue1/sensorValue0; // used to modify motor speed2 according to LDR reading ratio
+  
+      if (sensorValue0 > sensorValue1) 
+      {
+       if ( 1<speed1<4) 
+       {
+          analogWrite (enable1, 100*speed1); //modified initial speed to be 100, so now range is 100-400
+          digitalWrite (in1, HIGH);
+          digitalWrite (in2, LOW);
+          analogWrite (enable2, 100*speed1);
+          digitalWrite (in3, LOW);
+          digitalWrite (in4, HIGH);
+       }
+      }
+       else
+      {
+       if (1<speed2<4)
+       {
+          analogWrite (enable1, 100*speed2);
+          digitalWrite (in1, LOW);
+          digitalWrite (in2, HIGH);
+          analogWrite (enable2, 100*speed2);
+          digitalWrite (in3, HIGH);
+          digitalWrite (in4, LOW);
+       }
+      }
+    }`  
+
+-General question: does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)
