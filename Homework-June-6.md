@@ -9,7 +9,7 @@
 -2)  
 -want to have motor speed controlled by LDR reading, so if one side is much brighter than the other, the device will turn faster  
 -worked, except with opposite result, the larger the difference in LDR reading, the slower the speed. Also the modified speed should still be a constant number, but in this case the motor slows to complete stop. 
--definitely a coding issue, maybe caused by what falls outside of the if statement that controls speed (enable)?
+-definitely a coding issue, maybe caused by what falls outside of the if statement that controls speed (enable)?  
 -tidied up code, seemed to work, but don't know why it's fixed. 
 
     `  
