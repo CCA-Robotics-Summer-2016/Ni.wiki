@@ -149,4 +149,10 @@
       }
     }`  
 
--General question: does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)
+-General question: does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)  
+
+-3) https://www.youtube.com/watch?v=kJFc4JUYMCs  
+
+# Reading:  
+
+-1) 
