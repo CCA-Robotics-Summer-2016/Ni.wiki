@@ -10,7 +10,8 @@
 -want to have motor speed controlled by LDR reading, so if one side is much brighter than the other, the device will turn faster  
 -worked, except with opposite result, the larger the difference in LDR reading, the slower the speed. Also the modified speed should still be a constant number, but in this case the motor slows to complete stop. 
 -definitely a coding issue, maybe caused by what falls outside of the if statement that controls speed (enable)?  
--tidied up code, seemed to work, but don't know why it's fixed. 
+-tidied up code, seemed to work, but don't know why it's fixed.  
+-Another possible cause: one LDR is receiving high initial reading, causing high initial speed, subsequent light condition change might result in motor slowing down. 
 
     `  
     const int enable1 = 6; 
@@ -153,6 +154,12 @@
 
 -3) https://www.youtube.com/watch?v=kJFc4JUYMCs  
 
-# Reading:  
+# HC-SR04  
+-1) what's the range of measurement?
 
--1) 
+# Reading:  
+-1) sensor: VCNL4010 Proximity/Light sensor, IR distance sensor includes cable (10cm-500cm)  
+
+-2) Function:  
+-for returntype = void, This returntype specifies that our block of code will not return any value. can you give an example where it does return value to understand the difference.  
+-my understanding is 
