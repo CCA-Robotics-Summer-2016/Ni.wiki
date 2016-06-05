@@ -150,16 +150,26 @@
       }
     }`  
 
--General question: does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)  
+-General question:  
+*does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)  
+*some int is declared in the beginning, some within void loop
 
 -3) https://www.youtube.com/watch?v=kJFc4JUYMCs  
 
 # HC-SR04  
--1) what's the range of measurement?
+-1) what's the range of measurement? doesn't seem to be very reliable at long range. 
 
 # Reading:  
 -1) sensor: VCNL4010 Proximity/Light sensor, IR distance sensor includes cable (10cm-500cm)  
 
 -2) Function:  
--for returntype = void, This returntype specifies that our block of code will not return any value. can you give an example where it does return value to understand the difference.  
--my understanding is 
+-for returntype = void, "This returntype specifies that our block of code will not return any value". can you give an example where it does return value to understand the difference.?  
+-Can function be containers to be called else where in the code?  
+
+-3)  thoughts and Interesting thing I learned:  
+-thermocouple can withstand extreme temperature variation, so simplicity in design sometimes can accomplish a lot more than complicated electronics.  
+-if white surface reflects more light, LDR can be used to follow a white line, if the adjacent color is black. (can be used to read grayscale gradient?). but ideal world has too much light variations, seems to work best in a controlled environment.  
+
+-4)  stepper motor: "Now try and find the maximum speed for the stepper by increasing the speed above 20. After a certain point, you will find that the motor does not move at all. This is because it just cannot keep up with the stream of pulses asking it to step." 
+
+
