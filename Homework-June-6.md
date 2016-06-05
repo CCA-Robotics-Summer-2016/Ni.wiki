@@ -152,7 +152,7 @@
 
 -General question:  
 *does code order matter? (enable HIGH first, then in1,2 direction, or reverse will also work?)  
-*some int is declared in the beginning, some within void loop
+
 
 -3) https://www.youtube.com/watch?v=kJFc4JUYMCs  
 
@@ -170,6 +170,13 @@
 -thermocouple can withstand extreme temperature variation, so simplicity in design sometimes can accomplish a lot more than complicated electronics.  
 -if white surface reflects more light, LDR can be used to follow a white line, if the adjacent color is black. (can be used to read grayscale gradient?). but ideal world has too much light variations, seems to work best in a controlled environment.  
 
--4)  stepper motor: "Now try and find the maximum speed for the stepper by increasing the speed above 20. After a certain point, you will find that the motor does not move at all. This is because it just cannot keep up with the stream of pulses asking it to step." 
+-4)  stepper motor & servo:  
+- you can be more exact in controlling degree or cycle of turning compared to regular motor  
+- can you show an example of Serial.parseInt()? is it only taking 1 value from serial monitor?
+
+#General Question:  
+-1)  why some int is declared at the beginning, but some within void loop  
+-2)  instead of single LDR, is there an integrated light sensing unit? (like 30 LDR bundled together with individual controls? or a light sensing surface with gradient reading capabilities?) 
+
 
 
