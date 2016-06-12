@@ -1,3 +1,6 @@
+#What this is:  
+-A floor lamp that remains off when ambient light is sufficient and when there is no one around. When room gets dark AND when someone is present the lamp is opened and lit up whose degree of opening and intensity / color of light is proportional to how close someone is to use it. When this person leaves the vicinity, the lamp automatically shuts off.  
+
 -![](http://i.imgur.com/iP7mqpE.jpg)
 
 -![](http://i.imgur.com/PW9KPbu.jpg)
