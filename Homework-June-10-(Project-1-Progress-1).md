@@ -16,13 +16,13 @@
 
 #Code  
 - work in progress  
-'/*
-   Project Light
-   Goal:-A floor lamp that remains off when ambient light is sufficient and when there is no one around.
-   When room gets dark AND when someone is present the lamp is opened and lit up whose degree of opening
-   and intensity / color of light is proportional to how close someone is to use it. When this person
-   leaves the vicinity, the lamp automatically shuts off.
-*/
+    '/*
+    Project Light
+    Goal:-A floor lamp that remains off when ambient light is sufficient and when there is no one around.
+    When room gets dark AND when someone is present the lamp is opened and lit up whose degree of opening
+    and intensity / color of light is proportional to how close someone is to use it. When this person
+    leaves the vicinity, the lamp automatically shuts off.
+    */
 
 const int enable1 = 5;//sets motor spin speed
 const int in1 = 4;//control direction of spin
