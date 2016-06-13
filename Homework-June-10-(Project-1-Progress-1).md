@@ -16,8 +16,8 @@
 
 #Code  
 - work in progress  
-    `    
-    /*
+    
+    `    /*
     Project Light
     Goal:-A floor lamp that remains off when ambient light is sufficient and when there is no one around.
     When room gets dark AND when someone is present the lamp is opened and lit up whose degree of opening
@@ -92,5 +92,4 @@
 
 
     }
-
-    `
+`
