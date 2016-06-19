@@ -10,6 +10,7 @@ then I opened a new window just to test the sweep, I did the same thing of addin
       }
       delay(50);
       myServo.write(0);
-    }`
+    }
+`
 
 However, after messing with the code, I found out for function sweepandmeasure, if the for loop is set up with condition of degree <= max desired degree, myServo.write(0) will not return servo to 0. However, if condition is degree < max desired degree, myServo.write(0) will return servo to 0. I don't know why.
