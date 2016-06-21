@@ -1,4 +1,6 @@
-`import processing.serial.*;
+`
+***
+import processing.serial.*;
 
 Serial myPort;        // The serial port
 int Pos = 0;       // input position from sensor
@@ -45,3 +47,12 @@ void serialEvent (Serial myPort) {
     inByte = map(inByte, 0, 1023, 0, height);
   }
 }`
+***
+
+***
+
+***
+
+***
+
+***
