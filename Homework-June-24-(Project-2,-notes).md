@@ -13,4 +13,10 @@ attempt#2: make one sweep / measure readings (with how ever many chuncks of divi
 attempt#3: import data in processing by using a split(string, ',') to auto create an array from each line of number  
 attempt#4: printed the imported value, discovered a NaN at the end of each line.  
 attempt#5: suspected that the additional value of NaN came from arduino code. But arduino serial monitor reads correct # of measurements. Found out in arduino a , separated last value as well, which mean a blank space is also imported, resulting in a NaN.    
-attempt#6: manually added another print value of 0 at the end of last ",". Everything works in processing now!
+attempt#6: manually added another print value of 0 at the end of last ",". Everything works in processing now!  
+
+## 3)  
+things to watch out:  
+the starting position of the servo at 0 degree is at the right hand side.   
+the starting position of the graph when looking forward is at left hand side.  
+the imported array need to be reversed. 
