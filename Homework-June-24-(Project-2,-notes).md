@@ -17,6 +17,8 @@ attempt#6: manually added another print value of 0 at the end of last ",". Every
 
 ## 3)  
 things to watch out:  
+when testing the graph, the input direction is reversed.  
+Then found out:   
 the starting position of the servo at 0 degree is at the right hand side.   
 the starting position of the graph when looking forward is at left hand side.  
 the imported array need to be reversed. 
