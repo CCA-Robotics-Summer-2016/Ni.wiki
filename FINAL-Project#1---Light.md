@@ -3,10 +3,8 @@ This is a 3 week long independent project that aims to create an interactive flo
 
 The main (expected) problems are in the mechanical design of the contraption, where added tolerances and weight of the legs make the device incapable of fully opening. 
 
-
-![](http://imgur.com/FDnQrgZ)
-![](http://imgur.com/UHM4Sxe)
-![](http://imgur.com/mNTX168)
-![](http://imgur.com/y5UA4Yg)
-![](http://imgur.com/DSMSaXv)
-![](http://imgur.com/O76bOw6)
+![](http://i.imgur.com/FDnQrgZ.jpg)
+![](http://i.imgur.com/UHM4Sxe.jpg)
+![](http://i.imgur.com/y5UA4Yg.jpg)
+![](http://i.imgur.com/DSMSaXv.jpg)
+![](http://i.imgur.com/O76bOw6.jpg)
